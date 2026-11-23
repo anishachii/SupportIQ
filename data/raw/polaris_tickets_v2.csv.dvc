@@ -1,0 +1,5 @@
+outs:
+- md5: 18f3c82514c448fec18d2ccc4d343415
+  size: 10397661
+  hash: md5
+  path: polaris_tickets_v2.csv

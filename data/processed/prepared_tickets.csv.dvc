@@ -1,0 +1,5 @@
+outs:
+- md5: b36e0bc20e17ef1261ca2a3dd5aa71f7
+  size: 9088840
+  hash: md5
+  path: prepared_tickets.csv

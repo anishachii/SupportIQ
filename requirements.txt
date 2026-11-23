@@ -1,0 +1,16 @@
+
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+streamlit
+fastapi
+uvicorn
+pydantic
+joblib
+sentence-transformers
+transformers
+accelerate
+chromadb
+vaderSentiment
