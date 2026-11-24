@@ -1,0 +1,5 @@
+outs:
+- md5: 94cfb01f8ffcec286d79241f3861ba94
+  size: 988933
+  hash: md5
+  path: sentiment_confidence_validation.csv

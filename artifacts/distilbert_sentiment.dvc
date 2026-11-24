@@ -1,0 +1,6 @@
+outs:
+- md5: f045056007e3286d76d55244335a1be9.dir
+  size: 268563152
+  nfiles: 5
+  hash: md5
+  path: distilbert_sentiment
