@@ -14,3 +14,5 @@ transformers
 accelerate
 chromadb
 vaderSentiment
+mlflow
+dagshub
