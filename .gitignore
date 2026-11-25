@@ -28,3 +28,8 @@ checkpoints/
 /incident_evaluation_episode_matches.csv
 /incident_detection_results.png
 /daily_ticket_volume.png
+/incident_enrichment_breakdown.csv
+/incident_enrichment_summary.csv
+/incident_reports.csv
+/incident_ticket_evidence.csv
+/incident_root_cause_analysis.csv
