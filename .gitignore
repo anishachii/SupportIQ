@@ -33,3 +33,6 @@ checkpoints/
 /incident_reports.csv
 /incident_ticket_evidence.csv
 /incident_root_cause_analysis.csv
+
+# Generated AI investigation reports
+ai_investigations/
