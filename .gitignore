@@ -21,3 +21,10 @@ checkpoints/
 
 # IDE files
 .vscode/
+/detected_incidents.csv
+/incident_episodes.csv
+/classified_incidents.csv
+/incident_evaluation_event_matches.csv
+/incident_evaluation_episode_matches.csv
+/incident_detection_results.png
+/daily_ticket_volume.png

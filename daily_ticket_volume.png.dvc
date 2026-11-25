@@ -1,0 +1,5 @@
+outs:
+- md5: 7424e04b4c1c8895497688b982797444
+  size: 132276
+  hash: md5
+  path: daily_ticket_volume.png

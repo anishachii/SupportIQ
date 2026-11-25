@@ -1,0 +1,5 @@
+outs:
+- md5: 4910dab21787cfc5f6609df65266da7a
+  size: 1292
+  hash: md5
+  path: detected_incidents.csv
