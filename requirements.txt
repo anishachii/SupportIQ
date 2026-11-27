@@ -16,3 +16,4 @@ chromadb
 vaderSentiment
 mlflow
 dagshub
+requests
